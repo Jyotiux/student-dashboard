@@ -1,0 +1,6 @@
+student_id,name,subject,score,date
+1,Alice,Math,85,2023-01-10
+2,Bob,Science,92,2023-01-11
+3,Charlie,Math,78,2023-01-12
+4,Diana,English,88,2023-01-10
+5,Ethan,Science,73,2023-01-13
